@@ -440,6 +440,7 @@ describe("astroSearch", () => {
 
     const hookOptions = {
       assets: new Map(),
+      collections: {},
       dir: pathToDirectoryURL(pagefindSitePath),
       logger: createIntegrationLogger("astro-search"),
       pages: [{ pathname: "/" }],

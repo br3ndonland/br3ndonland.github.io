@@ -135,6 +135,8 @@ To add releases, invoke the repository skill with `$awesome-discs URL1 URL2`, or
 - If dependency changes are made, run `pnpm dedupe` and full validation (`check`, `build`, `test`).
 - Keep dependency updates scoped and justified.
 - To update Astro and related dependencies, run `pnpm -s dlx @astrojs/upgrade && pnpm dedupe`.
+  - `@astrojs/upgrade` passes exact versions to `pnpm add`, so pnpm replaces existing semver ranges in `package.json` with exact versions. After upgrading, restore each upgraded package's previous range prefix (for example, `^`) on the new version, then run `pnpm install` so the lockfile specifiers match.
+- The custom Markdown plugins in `src/plugins/satteri/` import `satteri` directly, and `@astrojs/markdown-satteri` depends on its own `satteri` version. Keep the direct `satteri` range in `package.json` matched to the range that `@astrojs/markdown-satteri` declares. Because `satteri` is on `0.x`, a caret range does not cross minor versions, so `pnpm up` will not move it to a new minor. After updating either package, run `pnpm why satteri` and confirm a single version is installed. Two versions cause type errors where plugins are passed to the processor.
 
 ## Agent workflow for this repo
 
