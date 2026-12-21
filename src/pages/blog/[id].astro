@@ -6,6 +6,7 @@ import DateRange from "@components/DateRange.astro"
 import Hero from "@components/Hero.astro"
 import Icon from "@components/Icon.astro"
 import LightboxImage from "@components/LightboxImage.astro"
+import LightboxVideo from "@components/LightboxVideo.astro"
 import TableOfContents from "@components/TableOfContents.astro"
 import { BLOG, SITE } from "@consts"
 
@@ -23,6 +24,17 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props
 const { Content, headings } = await render(entry)
+const hasContent = Boolean(entry.body?.trim())
+const videos = import.meta.glob<string>("/src/videos/*", {
+  eager: true,
+  import: "default",
+})
+const video = entry.data.video
+  ? videos[entry.data.video.replace(/^@videos\//, "/src/videos/")]
+  : undefined
+if (entry.data.video && !video) {
+  throw new Error(`Video not found for ${entry.id}: ${entry.data.video}`)
+}
 ---
 
 <BaseLayout
@@ -52,36 +64,52 @@ const { Content, headings } = await render(entry)
             }
           </div>
           {
-            entry.data.image && (
-              <LightboxImage
-                src={entry.data.image.src}
-                alt={entry.data.image.alt}
+            video ? (
+              <LightboxVideo
+                src={video}
+                thumbnail={entry.data.image?.src}
+                alt={entry.data.image?.alt}
+                title={entry.data.title}
                 imageClass="img-hero"
                 gallery={entry.id}
                 loading="eager"
               />
+            ) : (
+              entry.data.image && (
+                <LightboxImage
+                  src={entry.data.image.src}
+                  alt={entry.data.image.alt}
+                  imageClass="img-hero"
+                  gallery={entry.id}
+                  loading="eager"
+                />
+              )
             )
           }
           <p>{entry.data.description}</p>
         </Hero>
       </div>
     </header>
-    <main class="wrapper content-layout">
-      <TableOfContents
-        headings={headings}
-        title={entry.data.title}
-        variant="desktop"
-      />
-      <article class="content">
-        <Content />
-      </article>
-    </main>
+    {
+      hasContent && (
+        <main class="wrapper content-layout">
+          <TableOfContents
+            headings={headings}
+            title={entry.data.title}
+            variant="desktop"
+          />
+          <article class="content">
+            <Content />
+          </article>
+        </main>
+      )
+    }
   </div>
   <Contact />
 </BaseLayout>
 
 <style>
-  header {
+  header:has(+ main) {
     border-bottom: 1px solid var(--gray-800);
     padding-bottom: 2.5rem;
   }

@@ -535,8 +535,13 @@ tbody tr + tr > :is(th, td) {
   width: 100%;
 }
 
-.lightbox-image:has(.img-hero) {
+.lightbox-image:has(.img-hero),
+.lightbox-video:has(.img-hero) {
   border-radius: 1.5rem;
+}
+
+.lightbox-video:has(.img-hero) {
+  align-self: center;
 }
 
 .lightbox-video {

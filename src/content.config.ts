@@ -59,6 +59,10 @@ const blog = defineCollection({
           alt: z.string().default(""),
         })
         .optional(),
+      video: z
+        .string()
+        .regex(/^@videos\/.+/)
+        .optional(),
     }),
 })
 
