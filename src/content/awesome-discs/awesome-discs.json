@@ -5009,6 +5009,34 @@
     ]
   },
   {
+    "id": "turkey-shoot-1982",
+    "title": "Turkey Shoot",
+    "originalReleaseDate": "1982-09-24",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0082338/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/39899"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Turkey_Shoot_%281982_film%29"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Powerhouse",
+        "subLabel": "Indicator",
+        "date": "2026-12-15",
+        "url": "https://www.blu-ray.com/movies/Turkey-Shoot-4K-Blu-ray/419318/"
+      }
+    ]
+  },
+  {
     "id": "first-blood-1982",
     "title": "First Blood",
     "originalReleaseDate": "1982-10-22",
