@@ -2260,6 +2260,38 @@
     ]
   },
   {
+    "id": "fando-y-lis-1968",
+    "title": "Fando y Lis",
+    "originalReleaseDate": "1968-11-17",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0061643/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/33257"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fando_y_Lis"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
+      }
+    ]
+  },
+  {
     "id": "a-touch-of-zen-1970",
     "title": "A Touch of Zen",
     "originalReleaseDate": "1970-07-10",
@@ -2369,6 +2401,38 @@
         "distributor": "Criterion Collection",
         "date": "2022-03-15",
         "url": "https://www.blu-ray.com/movies/Le-Cercle-Rouge-4K-Blu-ray/307218/"
+      }
+    ]
+  },
+  {
+    "id": "el-topo-1970",
+    "title": "El Topo",
+    "originalReleaseDate": "1970-12-18",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0067866/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/13041"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_Topo"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
       }
     ]
   },
@@ -2868,6 +2932,38 @@
         "distributor": "Arrow",
         "date": "2026-07-28",
         "url": "https://www.blu-ray.com/movies/Soylent-Green-4K-Blu-ray/411406/"
+      }
+    ]
+  },
+  {
+    "id": "the-holy-mountain-1973",
+    "title": "The Holy Mountain",
+    "originalReleaseDate": "1973-05-18",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0071615/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/8327"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Holy_Mountain_%281973_film%29"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
       }
     ]
   },
@@ -4334,6 +4430,38 @@
         "subLabel": "Transmission",
         "date": "2026-02-23",
         "url": "https://www.blu-ray.com/movies/The-Stunt-Man-4K-Blu-ray/400381/"
+      }
+    ]
+  },
+  {
+    "id": "tusk-1980",
+    "title": "Tusk",
+    "originalReleaseDate": "1980-11-26",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0078356/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/86942"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tusk_%281980_film%29"
+      }
+    ],
+    "releases": [
+      {
+        "format": "Blu-ray",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
       }
     ]
   },
@@ -7251,6 +7379,38 @@
     ]
   },
   {
+    "id": "santa-sangre-1989",
+    "title": "Santa Sangre",
+    "originalReleaseDate": "1989-05-19",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0098253/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/19236"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Santa_Sangre"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
+      }
+    ]
+  },
+  {
     "id": "indiana-jones-and-the-last-crusade-1989",
     "title": "Indiana Jones and the Last Crusade",
     "originalReleaseDate": "1989-05-24",
@@ -8478,6 +8638,38 @@
         "distributor": "Criterion Collection",
         "date": "2023-02-21",
         "url": "https://www.blu-ray.com/movies/Dazed-and-Confused-4K-Blu-ray/327468/"
+      }
+    ]
+  },
+  {
+    "id": "the-rainbow-thief-1994",
+    "title": "The Rainbow Thief",
+    "originalReleaseDate": "1994-01-19",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0100456/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/35165"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Rainbow_Thief"
+      }
+    ],
+    "releases": [
+      {
+        "format": "Blu-ray",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
       }
     ]
   },
@@ -10635,6 +10827,70 @@
     ]
   },
   {
+    "id": "the-dance-of-reality-2013",
+    "title": "The Dance of Reality",
+    "originalReleaseDate": "2013-05-18",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt2301592/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/137698"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Dance_of_Reality"
+      }
+    ],
+    "releases": [
+      {
+        "format": "Blu-ray",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jodorowsky-s-dune-2013",
+    "title": "Jodorowsky's Dune",
+    "originalReleaseDate": "2013-05-18",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt1935156/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/191720"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jodorowsky%27s_Dune"
+      }
+    ],
+    "releases": [
+      {
+        "format": "Blu-ray",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
+      }
+    ]
+  },
+  {
     "id": "blue-is-the-warmest-color-2013",
     "title": "Blue Is the Warmest Color",
     "originalReleaseDate": "2013-05-23",
@@ -10744,6 +11000,38 @@
     ]
   },
   {
+    "id": "endless-poetry-2016",
+    "title": "Endless Poetry",
+    "originalReleaseDate": "2016-05-14",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt4451458/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/325385"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Endless_Poetry"
+      }
+    ],
+    "releases": [
+      {
+        "format": "Blu-ray",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
+      }
+    ]
+  },
+  {
     "id": "rings-2017",
     "title": "Rings",
     "originalReleaseDate": "2017-02-02",
@@ -10800,6 +11088,38 @@
         "distributor": "Criterion Collection",
         "date": "2021-11-23",
         "url": "https://www.blu-ray.com/movies/Uncut-Gems-4K-Blu-ray/299751/"
+      }
+    ]
+  },
+  {
+    "id": "psychomagic-a-healing-art-2019",
+    "title": "Psychomagic, a Healing Art",
+    "originalReleaseDate": "2019-09-03",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt10510736/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/512229"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://fr.wikipedia.org/wiki/Psychomagie,_un_art_pour_gu%C3%A9rir"
+      }
+    ],
+    "releases": [
+      {
+        "format": "Blu-ray",
+        "distributor": "Umbrella",
+        "date": "2026-12-09",
+        "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/",
+        "collection": {
+          "id": "jodorowsky-2026",
+          "title": "Jodorowsky",
+          "url": "https://www.blu-ray.com/movies/Jodorowsky-Blu-ray/417608/"
+        }
       }
     ]
   },
