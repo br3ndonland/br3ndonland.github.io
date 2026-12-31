@@ -5125,6 +5125,33 @@
     ]
   },
   {
+    "id": "fire-and-ice-1983",
+    "title": "Fire and Ice",
+    "originalReleaseDate": "1983-03-25",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0085542/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/15035"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fire_and_Ice_%281983_film%29"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Blue Underground",
+        "date": "2026-06-30",
+        "url": "https://www.blu-ray.com/movies/Fire-and-Ice-4K-Blu-ray/277668/"
+      }
+    ]
+  },
+  {
     "id": "wargames-1983",
     "title": "WarGames",
     "originalReleaseDate": "1983-06-03",
