@@ -2759,6 +2759,33 @@
     ]
   },
   {
+    "id": "un-flic-1972",
+    "title": "Un Flic",
+    "originalReleaseDate": "1972-10-25",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0067900/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/42741"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Un_flic"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "StudioCanal",
+        "date": "2026-12-14",
+        "url": "https://www.blu-ray.com/movies/Un-Flic-4K-Blu-ray/422676/"
+      }
+    ]
+  },
+  {
     "id": "aguirre-the-wrath-of-god-1972",
     "title": "Aguirre, the Wrath of God",
     "originalReleaseDate": "1972-12-29",
