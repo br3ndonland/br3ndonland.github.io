@@ -7365,6 +7365,33 @@
     ]
   },
   {
+    "id": "when-harry-met-sally-1989",
+    "title": "When Harry Met Sally...",
+    "originalReleaseDate": "1989-07-12",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0098635/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/639"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Arrow",
+        "date": "2026-12-14",
+        "url": "https://www.blu-ray.com/movies/When-Harry-Met-Sally-4K-Blu-ray/421802/"
+      }
+    ]
+  },
+  {
     "id": "uhf-1989",
     "title": "UHF",
     "originalReleaseDate": "1989-07-21",
