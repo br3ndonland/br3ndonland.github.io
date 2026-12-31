@@ -1887,6 +1887,34 @@
     ]
   },
   {
+    "id": "doctor-zhivago-1965",
+    "title": "Doctor Zhivago",
+    "originalReleaseDate": "1965-12-22",
+    "urls": [
+      {
+        "type": "IMDb",
+        "url": "https://www.imdb.com/title/tt0059113/"
+      },
+      {
+        "type": "TMDB",
+        "url": "https://www.themoviedb.org/movie/907"
+      },
+      {
+        "type": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Zhivago_%28film%29"
+      }
+    ],
+    "releases": [
+      {
+        "format": "UHD",
+        "distributor": "Warner Bros.",
+        "subLabel": "Warner Archive Collection",
+        "date": "2026-12-15",
+        "url": "https://www.blu-ray.com/movies/Doctor-Zhivago-4K-Blu-ray/422580/"
+      }
+    ]
+  },
+  {
     "id": "come-drink-with-me-1966",
     "title": "Come Drink with Me",
     "originalReleaseDate": "1966-04-07",
