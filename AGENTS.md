@@ -22,7 +22,6 @@ Instructions for coding agents working in this repository.
 - Default to pragmatic, concise communication.
 - Keep edits minimal and well-scoped; explain changes.
 - Prefer local context; use the web only when needed.
-- Make safe assumptions; ask only when necessary.
 - Follow existing formatting and naming patterns.
 - Sort lists alphabetically by default unless there is a clear reason not to.
 - Do not add licenses/headers unless explicitly requested.
