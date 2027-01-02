@@ -65,10 +65,6 @@ Instructions for coding agents working in this repository.
     echo "<pr-body>" | pnpm exec prettier --parser markdown --print-width 72 --prose-wrap always
     ```
 
-### MCP servers
-
-- Always use the Astro MCP server to answer questions about Astro and search the Astro documentation (docs.astro.build).
-
 ## Required local validation
 
 Run these commands from repository root before opening a PR:
